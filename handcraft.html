@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>あなたにおすすめの刺繍技法</title>
+  <link rel="stylesheet" href="handcraft.css">
+</head>
+<body>
+  <h1>あなたにおすすめの刺繍技法を診断しよう</h1>
+  <p class="text">次の質問に答えると、おすすめの刺繍がわかるかも！</p>
+
+<section id="diagnosis">
+  <h2>おすすめ刺繍診断</h2>
+  <div id="question1">
+    <h3>Q1. どんな刺繍をしてみたいですか？</h3>
+    <p>作ってみたい作品のイメージに近いものを選んでください</p>
+
+    <div class="answer-area1">
+      <button type="button" class="answer-button1" value="A">
+        A：花や動物など、自由な絵柄を作りたい
+      </button>
+
+      <button type="button" class="answer-button1" value="B">
+        B：マス目に沿って規則的な模様を作りたい
+      </button>
+
+      <button type="button" class="answer-button1" value="C">
+        C：日本の伝統的な模様を作りたい
+      </button>
+
+      <button type="button" class="answer-button1" value="D">
+        D：まだ分からないので、簡単なものから始めたい
+      </button>
+    </div>
+  </div>
+  <div id="question2" style="display: none;">
+    <h3>Q2. どのような作品を作ってみたいですか？</h3>
+    <p>作ってみたい作品のイメージに近いものを選んでください</p>
+    <div class="answer-area2">
+      <button type="button" class="answer-button2" value="A">
+        A：小さくて簡単な作品から始めたい
+      </button>
+      <button type="button" class="answer-button2" value="B">
+        B：いろいろなステッチや技法を組み合わせた作品を作りたい
+      </button>
+      <button type="button" class="answer-button2" value="C">
+        C：時間をかけて大掛かりな作品に挑戦したい
+      </button>
+      <button type="button" class="answer-button2" value="D">
+        D：難易度や作品の大きさには拘らない
+      </button>
+    </div>
+
+  </div>
+
+</section>
+  <div id="result-area"></div>
+
+  <p class="attention">あくまでも目安です。自分に合った刺繍技法を見つける参考程度にしてください</p>
+  <script src="handcraft.js"></script>
+</body>
+</html>
